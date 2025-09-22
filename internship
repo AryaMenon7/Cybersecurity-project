@@ -1,0 +1,21 @@
+ Installed Nmap on my device from official website
+ Found out the local IP range- ***.***.0.0/**
+Performed TCP SYN scan using command nmap -sS***.***.0.0/** and got output of open ports
+
+***.***.1.1-- 
+open ports-53/tcp    service-  domain
+			     80/tcp               http
+			     443/tcp               https
+			     49152/tcp              unknown
+***.***.1.58
+open ports-1688/tcp    nsjtp-data
+           1839/tcp    netopia-vo1
+            3000/tcp    ppp
+            3001/tcp    nessus
+            7000/tcp    afs3-fileserver
+             9080/tcp    glrpc
+              11111/tcp   vce
+
+***.***.1.**  -1000 closed tcp ports (reset)
+***.***.1.**  -1000 closed tcp ports (reset)
+Used packet analyser-Wireshark to analyse packets and found commmon services running as in protocol MDNS
